@@ -183,7 +183,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     author: 'AH Maruf',
     role: 'Verified Buyer',
     time: '1:12 PM',
-    message: 'Onk onk bonnovad vaiya ❤️',
+    message: 'Onk onk donnobad vaiya ❤️',
     replyText: 'ধন্যবাদ মারুফ ভাই! আপনার পছন্দ করার জন্য কৃতজ্ঞতা।',
     rating: 5,
     verified: true,
