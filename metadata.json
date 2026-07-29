@@ -1,0 +1,6 @@
+{
+  "name": "Khusbu Perfume Combo",
+  "description": "Exclusive 2 Perfume Combo + 2 Free Attar Oil Gifts landing page with multi-product order checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
